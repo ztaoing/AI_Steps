@@ -1,5 +1,6 @@
-# AI_Steps
-分享与AI先关的论文及文章
+# AI_Keywords
+* [先验 prior](https://github.com/ztaoing/AI_Steps/blob/main/keywords/0-%E5%85%88%E9%AA%8C%EF%BC%88Prior%EF%BC%89.ipynb)
+* [上下文学习 In-Context Learning ]()
 
 
 # Transformer
