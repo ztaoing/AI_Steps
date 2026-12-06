@@ -12,6 +12,7 @@
 ## context
 * [TODO-you don`t need long context]()
 * [Learning without training: The implicit dynamics of in-context learning（arXiv:2507.16003）]()
+
   它直接回答了一个核心争议：
   - 大模型在推理时不更新参数，为什么能“学会”新任务？ 论文给出的答案是：
       - Transformer 块（自注意力层 + MLP）在数学上等价于对 MLP 层执行了一次隐式的低秩权重更新（Low-rank Weight Update）。
