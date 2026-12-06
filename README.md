@@ -16,7 +16,19 @@
   它直接回答了一个核心争议：
   - 大模型在推理时不更新参数，为什么能“学会”新任务？ 论文给出的答案是：
       - Transformer 块（自注意力层 + MLP）在数学上等价于对 MLP 层执行了一次隐式的低秩权重更新（Low-rank Weight Update）。
+      
+  In-Context Learning 本质上是隐式梯度更新
 * [TODO-A Circuit for In-Context Learning]()
+
+# 稀疏
+* [TODO-Weight-sparse transformers have interpretable circuits]()
+  - 与其在稠密模型中艰难地拆解纠缠的神经元，不如在训练阶段就强制模型变得“稀疏”，让可解释的电路自然涌现
+
+  
+# 大模型“自我认知”
+* [TODO-Emergent Introspective Awareness in Large Language Models]()
+
+
 
 # agent
 * [TODO-Building effective agent automations]()
