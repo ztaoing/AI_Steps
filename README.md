@@ -32,3 +32,7 @@
 
 # agent
 * [TODO-Building effective agent automations]()
+
+# 算力受限
+## minimax 在算力受限的情况下扩展模型智能
+* [Scaling Model Intelligence under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/tree/main)
