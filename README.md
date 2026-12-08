@@ -38,5 +38,5 @@
 * [TODO-Scaling Model Intelligence under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/tree/main)
 
 # 机械可解释性
-* [ACDC:Towards Automated Circuit Discovery for Mechanistic Interpretability]()
-* [Weight-sparse transformers have interpretable circuits]()
+* [TODO-ACDC:Towards Automated Circuit Discovery for Mechanistic Interpretability]()
+* [TODO-Weight-sparse transformers have interpretable circuits]()
