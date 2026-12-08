@@ -35,4 +35,8 @@
 
 # 算力受限
 ## minimax 在算力受限的情况下扩展模型智能
-* [Scaling Model Intelligence under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/tree/main)
+* [TODO-Scaling Model Intelligence under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/tree/main)
+
+# 机械可解释性
+* [ACDC:Towards Automated Circuit Discovery for Mechanistic Interpretability]()
+* [Weight-sparse transformers have interpretable circuits]()
