@@ -20,8 +20,8 @@
   In-Context Learning 本质上是隐式梯度更新
 * [TODO-A Circuit for In-Context Learning]()
 
-# kvCache
-
+# KVCache
+* [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression》（把 KV Cache 压缩推到极限）]()
 
 # 稀疏
 * [TODO-Weight-sparse transformers have interpretable circuits]()
