@@ -20,6 +20,9 @@
   In-Context Learning 本质上是隐式梯度更新
 * [TODO-A Circuit for In-Context Learning]()
 
+# kvCache
+
+
 # 稀疏
 * [TODO-Weight-sparse transformers have interpretable circuits]()
   - 与其在稠密模型中艰难地拆解纠缠的神经元，不如在训练阶段就强制模型变得“稀疏”，让可解释的电路自然涌现
