@@ -16,6 +16,8 @@
   它直接回答了一个核心争议：
   - 大模型在推理时不更新参数，为什么能“学会”新任务？ 论文给出的答案是：
       - Transformer 块（自注意力层 + MLP）在数学上等价于对 MLP 层执行了一次隐式的低秩权重更新（Low-rank Weight Update）。
+        - 基于注意力机制的层，隐式梯度更新会平滑衰减并收敛为0
+        - RNN的隐式更新无法收敛，表现出高度不稳定
       
   In-Context Learning 本质上是隐式梯度更新
 * [TODO-A Circuit for In-Context Learning]()
