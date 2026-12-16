@@ -6,7 +6,7 @@
 - [context](#context)
 - [KVCache](#KVCache)
 - [稀疏](#稀疏)
-- [大模型“自我认知”](#大模型“自我认知”)
+- [大模型-自我认知](#大模型-自我认知)
 - [agent](#agent)
 - [算力受限](#算力受限)
 - [机制可解释性](#机制可解释性)
@@ -39,7 +39,7 @@
   - 与其在稠密模型中艰难地拆解纠缠的神经元，不如在训练阶段就强制模型变得“稀疏”，让可解释的电路自然涌现
 
   
-# 大模型“自我认知”
+# 大模型-自我认知
 * [TODO-Emergent Introspective Awareness in Large Language Models]()
 
 
