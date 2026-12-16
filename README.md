@@ -1,4 +1,4 @@
-# AI_Keywords
+# Keywords
 * [先验 prior](https://github.com/ztaoing/AI_Steps/blob/main/keywords/0-%E5%85%88%E9%AA%8C%EF%BC%88Prior%EF%BC%89.ipynb)
 * [上下文学习 In-Context Learning ](https://github.com/ztaoing/AI_Steps/blob/main/keywords/1-%E4%B8%8A%E4%B8%8B%E6%96%87%E5%AD%A6%E4%B9%A0%EF%BC%88In-Context%20Learning%2C%20ICL%EF%BC%89.ipynb)
 # 目录
