@@ -3,6 +3,7 @@
 * [上下文学习 In-Context Learning ](https://github.com/ztaoing/AI_Steps/blob/main/keywords/1-%E4%B8%8A%E4%B8%8B%E6%96%87%E5%AD%A6%E4%B9%A0%EF%BC%88In-Context%20Learning%2C%20ICL%EF%BC%89.ipynb)
 * [贝叶斯](https://github.com/ztaoing/AI_Steps/blob/main/keywords/2.0-%E8%B4%9D%E5%8F%B6%E6%96%AF.ipynb)
   - [贝叶斯条件化]()
+* [JEPA]()
 # 目录
 - [Transformer](#Transformer)
 - [context](#context)
@@ -13,6 +14,7 @@
 - [算力受限](#算力受限)
 - [机制可解释性](#机制可解释性)
 - [贝叶斯方法](#贝叶斯方法)
+- [JEPA](#JEPA)
 
 
 # Transformer
@@ -72,3 +74,5 @@
     - 基于特征条件独立假设的经典算法，广泛用于文本分类与垃圾邮件过滤
   - 共轭先验：
     - 选择与似然形式匹配的先验（如 Beta-Binomial、Dirichlet-Multinomial），使后验有解析解
+
+# JEPA
