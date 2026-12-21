@@ -39,6 +39,7 @@
   In-Context Learning 本质上是隐式梯度更新
 * [An Explanation of In-context Learning as Implicit Bayesian Inference]()
   - 揭示大语言模型（LLM）上下文学习（In-Context Learning, ICL）底层机制的奠基性工作。它从隐式贝叶斯推断（Implicit Bayesian Inference）的视角，解开了“模型为何能在不更新任何权重的情况下，仅凭几个示例就学会新任务”的谜团
+  - [隐马尔可夫模型（HMM）](https://github.com/ztaoing/AI_Steps/blob/main/context/1-An%20Explanation%20of%20In-context%20Learning%20as%20Implicit%20%20Bayesian%20Inference/0.1-%E9%9A%90%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E6%A8%A1%E5%9E%8B%EF%BC%88HMM%EF%BC%89.ipynb)
   
 * [TODO-A Circuit for In-Context Learning]()
 
