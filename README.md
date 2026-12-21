@@ -37,8 +37,11 @@
         - RNN的隐式更新无法收敛，表现出高度不稳定
       
   In-Context Learning 本质上是隐式梯度更新
+* [An Explanation of In-context Learning as Implicit Bayesian Inference]()
+  - 揭示大语言模型（LLM）上下文学习（In-Context Learning, ICL）底层机制的奠基性工作。它从隐式贝叶斯推断（Implicit Bayesian Inference）的视角，解开了“模型为何能在不更新任何权重的情况下，仅凭几个示例就学会新任务”的谜团
+  
 * [TODO-A Circuit for In-Context Learning]()
-* [TODO-A Causal View of In-Context Learning]()
+
 
 # KVCache
 * [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression》（把 KV Cache 压缩推到极限）]()
@@ -78,5 +81,6 @@
     - 基于特征条件独立假设的经典算法，广泛用于文本分类与垃圾邮件过滤
   - 共轭先验：
     - 选择与似然形式匹配的先验（如 Beta-Binomial、Dirichlet-Multinomial），使后验有解析解
+
 
 # JEPA
